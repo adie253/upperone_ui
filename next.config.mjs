@@ -14,7 +14,7 @@ export default withNextra({
     return [
       {
         source: '/',
-        destination: '/resources',
+        destination: '/documentation',
         permanent: true,
       },
     ]
