@@ -1,0 +1,86 @@
+# UpperOne UI Documentation
+
+Welcome to the official documentation for **UpperOne UI**!
+
+**UpperOne UI** is a modern React component library packed with cool, animated components to help you build beautiful and interactive user interfaces quickly.  
+Whether you're creating dashboards, landing pages, or apps, UpperOne UI provides a collection of customizable and visually engaging elements designed to enhance your project’s look and feel.
+
+This guide will help you get started, customize, and use the components in your projects—just like Tailwind's docs.
+
+---
+
+## Getting Started
+
+To install UpperOne UI, run:
+
+```bash
+npm install upperone-ui
+```
+
+Import components in your project:
+
+```jsx
+import { Button, Card, Modal } from 'upperone-ui';
+```
+
+---
+
+## Usage Example
+
+```jsx
+import { Button } from 'upperone-ui';
+
+export default function Example() {
+  return <Button>Click Me</Button>;
+}
+```
+
+---
+
+## Customization
+
+UpperOne UI is designed to be flexible. You can customize styles using props or by overriding CSS variables.
+
+```jsx
+<Button color="primary" size="large">
+  Primary Button
+</Button>
+```
+
+---
+
+## Components
+
+- **Button** – For actions and forms
+- **Card** – For content grouping
+- **Modal** – For dialogs and overlays
+- **Input** – For forms
+- **Alert** – For notifications
+
+See the sidebar for full API reference.
+
+---
+
+## Theming
+
+You can change the theme by updating CSS variables or using the built-in theme provider.
+
+```jsx
+import { ThemeProvider } from 'upperone-ui';
+
+<ThemeProvider theme="dark">
+  <App />
+</ThemeProvider>
+```
+
+---
+
+## Resources
+
+- [GitHub Repository](https://github.com/adie253/upperone_ui)
+- [Figma UI Kit](https://www.figma.com/)
+- [Community Discord](https://discord.gg/4x3YtZsH)
+
+---
+
+Feel free to explore the components and contribute to UpperOne UI!
