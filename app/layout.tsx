@@ -2,7 +2,6 @@ import { Footer, Layout, Navbar } from 'nextra-theme-docs'
 import { Banner, Head } from 'nextra/components'
 import { getPageMap } from 'nextra/page-map'
 import 'nextra-theme-docs/style.css'
-import { LinkedInLogoIcon } from '@radix-ui/react-icons';
 
 export const metadata = {
   // Define your metadata here
@@ -18,11 +17,10 @@ const navbar = (
     logoLink="https://portfolio-ax-gray.vercel.app/"
     projectLink='https://github.com/adie253/upperone_ui'
     chatLink='https://discord.gg/WGtwEHhJ'
-  // chatIcon='<LinkedInLogoIcon />'
   // ... Your additional navbar options
   />
 )
-const footer = <Footer>Copyright{new Date().getFullYear()} © 2025 adie253.</Footer>
+const footer = <Footer>Copyright{new Date().getFullYear()} © 2025 adie253 [Aditya Ekhande].</Footer>
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   return (
